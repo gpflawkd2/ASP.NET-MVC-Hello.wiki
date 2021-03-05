@@ -80,7 +80,7 @@ namespace AspnetNote.Models
 ```
 #### 2.DbContext를 상속받는 Class 파일 생성
 
-DATA 폴더 생성 -> ~Context.cs 파일 생성
+Data 폴더 생성 -> ~Context.cs 파일 생성
 
 _/Data/AspnetNoteDbContext.cs_
 
@@ -111,7 +111,7 @@ View > Other Windows > Package Manager Console
 
 #### 4.add-migration +Migration명 입력 :Migration Code 생성
 
-<img src="https://user-images.githubusercontent.com/25132148/110054043-bc742d80-7d9d-11eb-880c-e188caec6203.png" width="80%" height="80%">
+<img src="https://user-images.githubusercontent.com/25132148/110054043-bc742d80-7d9d-11eb-880c-e188caec6203.png" width="100%" height="100%">
 
 *****
 실행 완료 후 Migrations 폴더 생성됨
@@ -122,6 +122,6 @@ View > Other Windows > Package Manager Console
 
 #### 5.update-database :생성된 Migration Code를 사용하여 DB Table 생성
 
-<img src="https://user-images.githubusercontent.com/25132148/110054397-5b008e80-7d9e-11eb-87eb-21966bbdf4a1.png" width="80%" height="80%">
+<img src="https://user-images.githubusercontent.com/25132148/110054397-5b008e80-7d9e-11eb-87eb-21966bbdf4a1.png" width="100%" height="100%">
 
 <img src="https://user-images.githubusercontent.com/25132148/110054789-15909100-7d9f-11eb-83d0-b091d28c02a2.png" width="50%" height="50%">
