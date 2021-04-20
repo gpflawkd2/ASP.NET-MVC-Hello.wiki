@@ -115,6 +115,8 @@ ex) add-migration AddingUserTables _-project NetCore.Migrations_
 
 프로젝트 지정 시 => -project + 프로젝트명
 
+cf. 바로 직전의 Migration 삭제 시: Remove-Migration -project NetCore.Migrations
+
 <img src="https://user-images.githubusercontent.com/25132148/110054043-bc742d80-7d9d-11eb-880c-e188caec6203.png" width="100%" height="100%">
 
 *****
@@ -125,6 +127,8 @@ ex) add-migration AddingUserTables _-project NetCore.Migrations_
 <img src="https://user-images.githubusercontent.com/25132148/110054163-f2b1ad00-7d9d-11eb-8337-f37ddd2df0a8.png" width="40%" height="40%">
 
 #### 5.update-database :생성된 Migration Code를 사용하여 DB Table 생성
+
+ex) update-database _-project NetCore.Migrations_
 
 <img src="https://user-images.githubusercontent.com/25132148/110054397-5b008e80-7d9e-11eb-87eb-21966bbdf4a1.png" width="100%" height="100%">
 
