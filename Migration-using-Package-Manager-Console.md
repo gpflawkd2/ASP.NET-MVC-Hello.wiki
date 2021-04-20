@@ -109,7 +109,11 @@ View > Other Windows > Package Manager Console
 
 <img src="https://user-images.githubusercontent.com/25132148/110053615-1aecdc00-7d9d-11eb-813d-f96f154ef808.png" width="50%" height="50%">
 
-#### 4.add-migration +Migration명 입력 :Migration Code 생성
+#### 4.add-migration + Migration명 입력: Migration Code 생성
+
+ex) add-migration AddingUserTables _-project NetCore.Migrations_
+
+프로젝트 지정 시 => -project + 프로젝트명
 
 <img src="https://user-images.githubusercontent.com/25132148/110054043-bc742d80-7d9d-11eb-880c-e188caec6203.png" width="100%" height="100%">
 
